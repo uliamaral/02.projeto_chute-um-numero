@@ -21,6 +21,17 @@ while acertou == False:
         print('Você acertou!')
         acertou = True
 
+input('\nPressione Enter para sair...')
+
+
+#pontos de melhoria:
+#se o usuário digitar um número mínimo maior do que o número máximo o programa deve inverter automaticamente.
+#se o usuário digitar uma letra o programa deve informar que só aceita números e perguntar de novo.
+#se p usuário digitar um número decimal vai funcionar do mesmo jeito? E se ele colocar um número negativo no intervalo, vai funcionar?
+
+
+
+
 
 
 
