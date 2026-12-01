@@ -1,0 +1,77 @@
+import os
+import time
+
+def animacao_olho():
+    # Cada item da lista é um "quadro" do desenho animado
+    quadros = [
+        # Quadro 1: Olho fechado
+        """
+                  . - ~ ~ ~ - .
+              . '               ' .
+            .   ─ ─ ─ ─ ─ ─ ─ ─ ─   .
+              ' .               . '
+                  ' - . _ . - '
+        """,
+        # Quadro 2: Olhando para o centro
+        """
+                  . - ~ ~ ~ - .
+              . '      .-.      ' .
+            .         ( ◉ )         .
+              ' .      '-'      . '
+                  ' - . _ . - '
+        """,
+        # Quadro 3: Olhando para a ESQUERDA
+        """
+                  . - ~ ~ ~ - .
+              . '  .-.          ' .
+            .     ( ◉ )             .
+              ' .  '-'          . '
+                  ' - . _ . - '
+        """,
+        # Quadro 4: Olhando para a DIREITA
+        """
+                  . - ~ ~ ~ - .
+              . '          .-.  ' .
+            .             ( ◉ )     .
+              ' .          '-'  . '
+                  ' - . _ . - '
+        """,
+        # Quadro 5: Piscada rápida (fechado)
+        """
+                  . - ~ ~ ~ - .
+              . '               ' .
+            .   ─ ─ ─ ─ ─ ─ ─ ─ ─   .
+              ' .               . '
+                  ' - . _ . - '
+        """,
+        # Quadro 6: Olhar fixo final (encarando o jogador)
+        """
+                  . - ~ ~ ~ - .
+              . '      .-.      ' .
+            .         ( ◈ )         .
+              ' .      '-'      . '
+                  ' - . _ . - '
+        """
+    ]
+
+    # Define a ordem e o tempo de pausa de cada quadro (índice_do_quadro, segundos)
+    sequencia = [
+        (0, 0.6),  # Começa fechado
+        (1, 0.5),  # Abre no centro
+        (2, 0.5),  # Olha para a esquerda
+        (3, 0.5),  # Olha para a direita
+        (1, 0.3),  # Volta ao centro
+        (4, 0.15), # Pisca rápido
+        (5, 0.8)   # Fica encarando você
+    ]
+
+    for indice, pausa in sequencia:
+        os.system('cls')  # Limpa o terminal do Windows
+        print("\n\n")
+        print(quadros[indice])
+        print("      ✦  ────────────────────────────────────────  ✦")
+        print("                 O  O R Á C U L O  O C U L T O      ")
+        print("      ✦  ────────────────────────────────────────  ✦")
+        time.sleep(pausa)
+
+animacao_olho()
